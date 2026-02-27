@@ -13,6 +13,7 @@
 | [Dimensions & Scheduling](Dimensions-and-Scheduling) | How services, staff, rooms, and resources work |
 | [Shortcodes Reference](Shortcodes-Reference) | Every shortcode with attributes and examples |
 | [Settings Reference](Settings-Reference) | All configuration options explained |
+| [Automation & Slot Generation](Automation) | How automatic slot generation, cron, and batch processing work |
 | [Stripe Payments & Subscriptions](Stripe-Payments) | Accepting payments directly with Stripe |
 | [Membership Plans](Membership-Plans) | Creating and managing recurring membership subscriptions |
 | [Subscribers Admin Page](Subscribers-Admin-Page) | Monitoring subscribers and subscription statuses |

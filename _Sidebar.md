@@ -5,6 +5,7 @@
 
 ### Core Concepts
 - [Dimensions & Scheduling](Dimensions-and-Scheduling)
+- [Automation & Slot Generation](Automation)
 - [Shortcodes Reference](Shortcodes-Reference)
 - [Settings Reference](Settings-Reference)
 

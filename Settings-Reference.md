@@ -171,6 +171,8 @@ See [Stripe Payments & Subscriptions](Stripe-Payments) for detailed setup instru
 
 ## Automation
 
+For a full guide covering setup, monitoring, WP-Cron vs. server cron, batch processing, and troubleshooting, see [Automation & Slot Generation](Automation).
+
 ### Slot Generation
 
 | Setting | Default | Description |
@@ -178,7 +180,7 @@ See [Stripe Payments & Subscriptions](Stripe-Payments) for detailed setup instru
 | Enable Auto-Generation | Disabled | Automatically generate future available time slots based on dimension schedules |
 | Generation Lookahead | 14 days | How many days ahead to generate slots |
 
-When enabled, a WordPress cron job runs regularly to create slots for the configured lookahead period.
+When enabled, a WordPress cron job runs every 15 minutes to create slots for the configured lookahead period.
 
 ---
 
