@@ -101,6 +101,8 @@ Each page setting includes a **Create Page** button that automatically generates
 
 ### HIPAA Compliance
 
+For a full setup guide including encryption key configuration, audit logging, and compliance checklists, see [HIPAA Compliance](HIPAA-Compliance).
+
 | Setting | Default | Description |
 |---------|---------|-------------|
 | Enable HIPAA Mode | Disabled | Enable HIPAA compliance features (audit logging, data protection). Can be locked via the `CLISYC_HIPAA_MODE` PHP constant. |

@@ -19,5 +19,8 @@
 ### Notifications
 - [Notifications & Output Templates](Notifications)
 
+### Compliance
+- [HIPAA Compliance](HIPAA-Compliance)
+
 ### Pro
 - [Pro Features Overview](Pro-Features)

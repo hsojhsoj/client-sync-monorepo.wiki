@@ -18,6 +18,7 @@
 | [Subscribers Admin Page](Subscribers-Admin-Page) | Monitoring subscribers and subscription statuses |
 | [Notifications & Output Templates](Notifications) | Email, SMS, and webhook notification setup |
 | [WooCommerce Integration](WooCommerce-Integration) | Using WooCommerce for payment processing |
+| [HIPAA Compliance](HIPAA-Compliance) | Encryption, audit logging, and PHI protection setup |
 | [Pro Features Overview](Pro-Features) | Everything included in Client Sync Pro |
 
 ---
