@@ -46,7 +46,7 @@ An appointment is a confirmed booking for a specific time slot, optionally linke
 Plans allow you to offer recurring subscriptions with booking limits and percentage discounts. Plans are managed via the Membership Plans CPT and displayed on the frontend with the `[clisyc_membership_plans]` shortcode. See [Membership Plans](Membership-Plans).
 
 ### Shortcodes
-Client Sync provides 20 shortcodes to build your frontend booking experience. From full booking calendars to user account pages to conditional content blocks, shortcodes let you assemble a complete client-facing interface. See [Shortcodes Reference](Shortcodes-Reference).
+Client Sync provides 21 shortcodes to build your frontend booking experience. From full booking calendars to user account pages to conditional content blocks, shortcodes let you assemble a complete client-facing interface. See [Shortcodes Reference](Shortcodes-Reference).
 
 ---
 

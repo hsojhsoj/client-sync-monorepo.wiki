@@ -1,6 +1,6 @@
 # Shortcodes Reference
 
-Client Sync provides 20 shortcodes to build your frontend booking experience. Place these in any WordPress page or post using the standard `[shortcode]` syntax.
+Client Sync provides 21 shortcodes to build your frontend booking experience. Place these in any WordPress page or post using the standard `[shortcode]` syntax.
 
 ---
 
@@ -102,6 +102,35 @@ Displays filtered search results for the primary dimension. Typically used as th
 
 ```
 [clisyc_search_results]
+```
+
+---
+
+### `[clisyc_services_grid]`
+Displays a responsive card grid of all published Primary Dimension items (services, rooms, properties, etc.). Each card can include an image, title, price, duration, excerpt, and a CTA button that links directly to your booking page with the item pre-selected — creating a seamless browse-to-book flow.
+
+The shortcode automatically detects your Primary Dimension from the dimension registry, so it works out of the box regardless of whether your primary dimension is Services, Rooms, Equipment, or any custom type.
+
+| Attribute | Default | Description |
+|-----------|---------|-------------|
+| `columns` | `3` | Number of grid columns (1–6). Responsive: collapses to 2 at 960px and 1 at 600px |
+| `limit` | `-1` | Maximum items to display. `-1` shows all |
+| `orderby` | `title` | Sort field: `title`, `date`, `menu_order`, `rand`, etc. |
+| `order` | `ASC` | Sort direction: `ASC` or `DESC` |
+| `show_image` | `true` | Show the featured image (falls back to a dimension icon placeholder) |
+| `show_excerpt` | `true` | Show a trimmed excerpt below the title |
+| `show_price` | `true` | Show the price (resolved from WooCommerce product or raw meta) |
+| `show_duration` | `true` | Show the duration in a human-readable format |
+| `link_to` | `booking` | Where the CTA links: `booking` (booking page with item pre-selected) or `single` (item's own page) |
+| `booking_page` | *(empty)* | Custom booking page URL. Empty = uses the page set in Client Sync Settings |
+| `button_text` | `auto` | CTA label. `auto` generates "Book {Dimension}" (e.g., "Book Service", "Book Room") |
+
+**Examples:**
+```
+[clisyc_services_grid]
+[clisyc_services_grid columns="2" orderby="menu_order"]
+[clisyc_services_grid columns="4" show_duration="false" button_text="Reserve Now"]
+[clisyc_services_grid limit="6" order="DESC" link_to="single"]
 ```
 
 ---
