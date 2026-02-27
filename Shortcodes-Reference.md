@@ -106,13 +106,18 @@ Displays filtered search results for the primary dimension. Typically used as th
 
 ---
 
-### `[clisyc_services_grid]`
-Displays a responsive card grid of all published Primary Dimension items (services, rooms, properties, etc.). Each card can include an image, title, price, duration, excerpt, and a CTA button that links directly to your booking page with the item pre-selected — creating a seamless browse-to-book flow.
+### `[clisyc_dimension_grid]`
+Displays a responsive card grid of items from any dimension (Services, Rooms, Practitioners, etc.). Each card can include an image, title, price, duration, excerpt, and a CTA button that links directly to your booking page with the item pre-selected — creating a seamless browse-to-book flow.
 
-The shortcode automatically detects your Primary Dimension from the dimension registry, so it works out of the box regardless of whether your primary dimension is Services, Rooms, Equipment, or any custom type.
+Cards automatically display each item's assigned color (set via the color picker in the backend) on hover borders, title link hover states, and placeholder backgrounds. If no color is assigned, a sensible default is used based on the dimension type (e.g., blue for services, green for rooms, purple for practitioners).
+
+By default, the shortcode displays items from your Primary Dimension. Use the `dimension` attribute to display any other enabled dimension.
+
+> **Backward compatibility:** `[clisyc_services_grid]` still works and is equivalent to `[clisyc_dimension_grid]` with no `dimension` attribute.
 
 | Attribute | Default | Description |
 |-----------|---------|-------------|
+| `dimension` | *(empty)* | Dimension slug to display (e.g., `clisyc_room`, `clisyc_practitioner`). Empty = Primary Dimension |
 | `columns` | `3` | Number of grid columns (1–6). Responsive: collapses to 2 at 960px and 1 at 600px |
 | `limit` | `-1` | Maximum items to display. `-1` shows all |
 | `orderby` | `title` | Sort field: `title`, `date`, `menu_order`, `rand`, etc. |
@@ -127,10 +132,12 @@ The shortcode automatically detects your Primary Dimension from the dimension re
 
 **Examples:**
 ```
-[clisyc_services_grid]
-[clisyc_services_grid columns="2" orderby="menu_order"]
-[clisyc_services_grid columns="4" show_duration="false" button_text="Reserve Now"]
-[clisyc_services_grid limit="6" order="DESC" link_to="single"]
+[clisyc_dimension_grid]
+[clisyc_dimension_grid dimension="clisyc_room" columns="2"]
+[clisyc_dimension_grid dimension="clisyc_practitioner" show_price="false"]
+[clisyc_dimension_grid columns="4" show_duration="false" button_text="Reserve Now"]
+[clisyc_dimension_grid limit="6" order="DESC" link_to="single"]
+[clisyc_services_grid]   <!-- backward compatible, uses Primary Dimension -->
 ```
 
 ---
